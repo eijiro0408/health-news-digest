@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "link": "https://news.yahoo.co.jp/articles/a385476d539d8a2b889d23464237e2def5563b1a",
-  "title": "介護保険料、所得120万円以上で負担増へ 所得区分20以上に（朝日新聞）"
- },
- {
-  "date": "2026-11-26",
-  "link": "https://www.47news.jp/15286807.html",
-  "title": "課税世帯移行時の介護保険料抑制 厚労省、上昇分を1年間半額に"
- },
- {
-  "date": "2026-11-26",
-  "link": "https://article.auone.jp/0dd670dc-9640-4f94-ab0c-772cbed43faf",
-  "title": "分娩扱う病院の6割超が赤字 出産費用無料化を巡り厚労省が調査"
- },
- {
-  "date": "2026-11-26",
-  "link": "https://news.infoseek.co.jp/amp/article/nkt_2026112509365374/",
-  "title": "11年ぶり増加の2026年上半期出生数　一方で島根県は43人の減少　背景に相次ぐ医療機関の分娩受け入れ休止　助成金や消防と連携した支援がスタート　島根県も早期のサポートを検討　地域を挙げた体制づくりを"
- },
- {
-  "date": "2026-11-26",
-  "link": "https://www.joint-kaigo.com/articles/50713/",
-  "title": "児発・放デイ、管理者の資格要件に実務経験 厚労省提案 経過措置も検討｜来年度改定"
- },
- {
-  "date": "2026-11-26",
-  "link": "https://gemmed.ghc-j.com/?p=77929",
-  "title": "2027年度介護報酬改定でも医療・介護連携の強化、リハビリ・栄養管理・口腔管理の一体的取り組みを推進—社保審・介護給付費分科会（3） | GemMed | データが拓く新時代医療"
- },
- {
-  "date": "2026-11-26",
-  "link": "https://news.ntv.co.jp/n/rkc/category/society/rcb645a0bb31bc4e2e8545cae2a92b05f9",
-  "title": "≪今でも国内の主要な感染症のひとつ≫高知市の社会福祉施設で結核集団感染【高知】"
- },
- {
   "date": "2026-11-27",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWTFTLWZ6ZUw3eU1Wd3NRY2VqeTlXSENzYU9pVXRya3VlQ2Jtbm1kSzFTZUN1NDlLLUw3bFNYd2dXTXJEX0hHMG5qZVhGdFIxR3Y1RkQzdDhOQ3FjQ0FUMzhYaUlaamhCeE8wUkhJak1adjVtTzh1dzQ3cjRFdkU?oc=5",
   "title": "65歳以上の介護保険料 年間合計所得120万円以上の層を対象に引き上げへ 所得低い一部の層は引き下げも"
@@ -523,5 +488,40 @@
   "date": "2026-12-10",
   "link": "https://topics.smt.docomo.ne.jp/article/oita/region/oita-EA33BF6E-59AD-4AA5-94DA-44B92696C4E0?fm=latestnews",
   "title": "豊後高田市香々地に認知症交流拠点「オレンジカフェ」　市内２カ所目、住民主体でイベントなど企画"
+ },
+ {
+  "date": "2026-12-11",
+  "link": "https://news.yahoo.co.jp/articles/a759bb0c3dc59b57e345d48cd222d614dd7b8fb0",
+  "title": "70歳からの医療費「2割負担」、年齢の引き上げも論点に。厚生労働大臣は年末までに結論を得る考え（LIMO）"
+ },
+ {
+  "date": "2026-12-11",
+  "link": "https://news.yahoo.co.jp/articles/d2eebb892fa185498954c8c2e6b291fcad3269d9",
+  "title": "高齢者の医療費「3割負担」拡大に向け所得水準の引き下げを検討 働くシニアからは戸惑いの声 現役世代の受け止めは?"
+ },
+ {
+  "date": "2026-12-11",
+  "link": "https://coki.jp/article/column/100504/",
+  "title": "65歳はもう高齢者ではない？厚労省が定義見直しへ 私たちは何歳まで働くのか"
+ },
+ {
+  "date": "2026-12-11",
+  "link": "https://news.yahoo.co.jp/articles/3e3c385dbccb41027b017e3c9e1409e4ed46312c",
+  "title": "ひろゆき氏 介護保険制度、金融機関に高齢者の株式配当等提出義務付け方針に「株買ってる庶民は罰ゲーム」"
+ },
+ {
+  "date": "2026-12-11",
+  "link": "https://www.caremanagement.jp/news/detail/32885",
+  "title": "【介護保険最新情報】処遇改善加算要件のケアプー実績、サービス終了時まで利用可"
+ },
+ {
+  "date": "2026-12-11",
+  "link": "https://news.yahoo.co.jp/articles/6775846d9a772957474101f4b6946f73b2695747",
+  "title": "「内密出産」初事例から５年、慈恵病院の理事長「母子を保護できる有効な手段」…匿名性保証の意義も強調"
+ },
+ {
+  "date": "2026-12-11",
+  "link": "https://news.yahoo.co.jp/articles/2cb30bfa7fde496ed515a1a3f335ec305f91ef6e",
+  "title": "熊本市の慈恵病院「内密出産」１年間で過去最多の２９人…県外から２４人で関東が１０人占める（読売新聞オンライン）"
  }
 ]
