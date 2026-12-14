@@ -22,11 +22,15 @@ on:
     - cron: "7 20 * * *"   # 日本時間 5:07
     - cron: "7 21 * * *"   # 日本時間 6:07
     - cron: "37 21 * * *"   # 日本時間 6:37
-  workflow_dispatch: # 手動実行ボタン（テスト用。押すとすぐ配信する）
-  # 毎朝 6:30 に外の目覚まし係（cron-job.org）から届く合図。
-  # 予約（schedule）とちがってすぐ動くので、これが本命。予約のほうは予備
-  repository_dispatch:
-    types: [morning]
+  # 手動実行ボタン（テスト用。押すとすぐ配信する）と、
+  # 毎朝 6:30 に外の目覚まし係（cron-job.org）から届く合図（morning: true）の両方をここで受ける。
+  # 合図は予約（schedule）とちがってすぐ動くので、これが本命。予約のほうは予備
+  workflow_dispatch:
+    inputs:
+      morning:
+        description: "毎朝の合図として動かす（7:00 まで待つ・配信済みなら何もしない）"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -58,7 +62,7 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
-        run: python digest.py ${{ github.event_name != 'workflow_dispatch' && '--once-per-day --not-before 01:15' || '' }}
+        run: python digest.py ${{ (github.event_name == 'schedule' || inputs.morning) && '--once-per-day --not-before 01:15' || '' }}
 
       - name: Web ページを更新
         if: steps.digest.outputs.skip != 'true'
@@ -76,4 +80,4 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
         # 予約・目覚まし係の合図のときは 7:00 まで待つ。手動実行のときは待たずにすぐ送る
-        run: python send_mail.py ${{ github.event_name != 'workflow_dispatch' && '--wait-until 07:00' || '' }}
+        run: python send_mail.py ${{ (github.event_name == 'schedule' || inputs.morning) && '--wait-until 07:00' || '' }}
